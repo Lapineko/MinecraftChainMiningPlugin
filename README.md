@@ -26,13 +26,14 @@ ChainMiningPlugin 是基于 Bukkit/Spigot API 开发的 Minecraft 服务端插�
 
 ## 安装
 
-### 方式一：使用仓库中现成的 Jar
+### 方式一：下载现成的安装包
 
-仓库的 `build/libs/` 目录中已提交构建好的 `ChainMiningPlugin-1.0.jar`（Releases 页面目前没有上传附件）：
+现成安装包有两种获取途径：
 
-1. 取得 `ChainMiningPlugin-1.0.jar`；
-2. 放入服务端的 `plugins/` 目录；
-3. 重启服务器。
+- **Releases 页面**（推荐）：打开 [v1.0 Release](https://github.com/Lapineko/MinecraftChainMiningPlugin/releases/tag/v1.0)，通过 Release **正文**中的链接下载 `ChainMiningPlugin-1.0.zip`（该 Release 的正式附件 Assets 为空，下载链接位于正文中），解压后得到 `ChainMiningPlugin-1.0.jar`。
+- **仓库内置**：仓库的 `build/libs/` 目录中已提交构建好的 `ChainMiningPlugin-1.0.jar`，可直接取用。
+
+获取后将 `ChainMiningPlugin-1.0.jar` 放入服务端的 `plugins/` 目录，重启服务器即可。
 
 ### 方式二：从源码构建
 
@@ -84,7 +85,7 @@ cd MinecraftChainMiningPlugin
 
 ## 环境要求
 
-- **服务端**：Minecraft 1.21（`plugin.yml` 中 `api-version: '1.21'`），需为基于 Bukkit/Spigot API 的服务端（如 Spigot、Paper）；插件针对 Spigot API `1.21-R0.1-SNAPSHOT` 编译，其他版本未经测试。
+- **服务端**：Minecraft 1.21（`plugin.yml` 中 `api-version: '1.21'`）。插件针对 Spigot API `1.21-R0.1-SNAPSHOT` 编译、仅使用 Bukkit/Spigot API，面向 Spigot 1.21 开发。Paper 等其他服务端的兼容性属于基于同一套 API 的推断，尚未实际测试；Minecraft 1.21 以外的版本同样未经测试。
 - **构建**：JDK 21（`build.gradle` 中 `targetJavaVersion = 21`）。
 
 ## 贡献

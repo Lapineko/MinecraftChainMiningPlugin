@@ -26,13 +26,14 @@ Das Plugin hat keine Konfigurationsdatei und keine Berechtigungsknoten: einfach 
 
 ## Installation
 
-### Option 1: Fertiges Jar aus dem Repository verwenden
+### Option 1: Fertiges Paket herunterladen
 
-Im Verzeichnis `build/libs/` des Repositories ist eine fertige `ChainMiningPlugin-1.0.jar` eingecheckt (die Releases-Seite enthält derzeit keine Anhänge):
+Das fertige Paket ist über zwei Wege erhältlich:
 
-1. `ChainMiningPlugin-1.0.jar` besorgen;
-2. in den `plugins/`-Ordner des Servers legen;
-3. Server neu starten.
+- **Releases-Seite** (empfohlen): Öffne das [v1.0-Release](https://github.com/Lapineko/MinecraftChainMiningPlugin/releases/tag/v1.0) und lade `ChainMiningPlugin-1.0.zip` über den Link im **Textkörper** des Releases herunter (der formale Assets-Bereich des Releases ist leer; der Download-Link steht im Textkörper). Entpacke die Datei, um `ChainMiningPlugin-1.0.jar` zu erhalten.
+- **Im Repository**: Im Verzeichnis `build/libs/` des Repositories ist eine fertige `ChainMiningPlugin-1.0.jar` eingecheckt und kann direkt verwendet werden.
+
+Lege `ChainMiningPlugin-1.0.jar` in den `plugins/`-Ordner des Servers und starte den Server neu.
 
 ### Option 2: Aus dem Quellcode bauen
 
@@ -86,7 +87,7 @@ Das Plugin erzeugt keine Konfigurationsdatei; folgendes Verhalten ergibt sich au
 
 ## Voraussetzungen
 
-- **Server**: Minecraft 1.21 (`api-version: '1.21'` in `plugin.yml`) mit einer Server-Software auf Basis der Bukkit/Spigot-API (z. B. Spigot, Paper). Das Plugin ist gegen die Spigot-API `1.21-R0.1-SNAPSHOT` kompiliert; andere Versionen sind ungetestet.
+- **Server**: Minecraft 1.21 (`api-version: '1.21'` in `plugin.yml`). Das Plugin ist gegen die Spigot-API `1.21-R0.1-SNAPSHOT` kompiliert, verwendet ausschließlich die Bukkit/Spigot-API und zielt auf Spigot 1.21 ab. Die Kompatibilität mit Paper und anderer Server-Software ist eine aus der gemeinsamen API abgeleitete Annahme und wurde nicht in der Praxis getestet; andere Minecraft-Versionen als 1.21 sind ebenfalls ungetestet.
 - **Build**: JDK 21 (`targetJavaVersion = 21` in `build.gradle`).
 
 ## Mitwirken

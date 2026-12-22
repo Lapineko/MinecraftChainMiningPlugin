@@ -26,13 +26,14 @@ The plugin has no config file and no permission nodes: drop it into the `plugins
 
 ## Installation
 
-### Option 1: use the prebuilt jar from the repository
+### Option 1: download a prebuilt package
 
-A built `ChainMiningPlugin-1.0.jar` is committed in the repository's `build/libs/` directory (the Releases page currently has no attached assets):
+A prebuilt package is available from two sources:
 
-1. Get `ChainMiningPlugin-1.0.jar`;
-2. Place it in your server's `plugins/` folder;
-3. Restart the server.
+- **Releases page** (recommended): open the [v1.0 release](https://github.com/Lapineko/MinecraftChainMiningPlugin/releases/tag/v1.0) and download `ChainMiningPlugin-1.0.zip` via the link in the release **body** (the release's formal Assets section is empty; the download link is in the body text). Unzip it to get `ChainMiningPlugin-1.0.jar`.
+- **In the repository**: a built `ChainMiningPlugin-1.0.jar` is committed in the repository's `build/libs/` directory and can be used directly.
+
+Place `ChainMiningPlugin-1.0.jar` in your server's `plugins/` folder and restart the server.
 
 ### Option 2: build from source
 
@@ -86,7 +87,7 @@ The plugin generates no config file; the following behavior is determined by the
 
 ## Requirements
 
-- **Server**: Minecraft 1.21 (`api-version: '1.21'` in `plugin.yml`) running server software based on the Bukkit/Spigot API (e.g. Spigot, Paper). The plugin is compiled against Spigot API `1.21-R0.1-SNAPSHOT`; other versions are untested.
+- **Server**: Minecraft 1.21 (`api-version: '1.21'` in `plugin.yml`). The plugin is compiled against Spigot API `1.21-R0.1-SNAPSHOT`, uses only the Bukkit/Spigot API, and targets Spigot 1.21. Compatibility with Paper and other server software is an inference from the shared API and has not been tested in practice; Minecraft versions other than 1.21 are likewise untested.
 - **Build**: JDK 21 (`targetJavaVersion = 21` in `build.gradle`).
 
 ## Contributing

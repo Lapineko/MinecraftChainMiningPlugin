@@ -26,13 +26,14 @@ ChainMiningPlugin は、Bukkit/Spigot API ベースで動作する Minecraft サ
 
 ## インストール
 
-### 方法1: リポジトリ内のビルド済み Jar を使う
+### 方法1: ビルド済みパッケージをダウンロードする
 
-リポジトリの `build/libs/` ディレクトリに、ビルド済みの `ChainMiningPlugin-1.0.jar` がコミットされています（Releases ページには現在アセットが添付されていません）:
+ビルド済みパッケージは2つの方法で入手できます:
 
-1. `ChainMiningPlugin-1.0.jar` を入手する。
-2. サーバーの `plugins/` フォルダに置く。
-3. サーバーを再起動する。
+- **Releases ページ**（推奨）: [v1.0 リリース](https://github.com/Lapineko/MinecraftChainMiningPlugin/releases/tag/v1.0) を開き、リリース**本文**内のリンクから `ChainMiningPlugin-1.0.zip` をダウンロードします（このリリースの正式な Assets は空で、ダウンロードリンクは本文内にあります）。解凍すると `ChainMiningPlugin-1.0.jar` が得られます。
+- **リポジトリ内**: リポジトリの `build/libs/` ディレクトリに、ビルド済みの `ChainMiningPlugin-1.0.jar` がコミットされているため、そのまま利用できます。
+
+`ChainMiningPlugin-1.0.jar` をサーバーの `plugins/` フォルダに置き、サーバーを再起動してください。
 
 ### 方法2: ソースからビルドする
 
@@ -86,7 +87,7 @@ cd MinecraftChainMiningPlugin
 
 ## 動作環境
 
-- **サーバー**: Minecraft 1.21（`plugin.yml` の `api-version: '1.21'`）。Bukkit/Spigot API ベースのサーバーソフトウェア（Spigot、Paper など）が必要。Spigot API `1.21-R0.1-SNAPSHOT` に対してコンパイルされており、他のバージョンは未テストです。
+- **サーバー**: Minecraft 1.21（`plugin.yml` の `api-version: '1.21'`）。Spigot API `1.21-R0.1-SNAPSHOT` に対してコンパイルされ、Bukkit/Spigot API のみを使用しており、Spigot 1.21 を対象としています。Paper など他のサーバーソフトウェアとの互換性は共通 API からの推測であり、実際にはテストしていません。Minecraft 1.21 以外のバージョンも同様に未テストです。
 - **ビルド**: JDK 21（`build.gradle` の `targetJavaVersion = 21`）。
 
 ## 貢献
